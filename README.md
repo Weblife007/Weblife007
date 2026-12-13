@@ -26,7 +26,7 @@ I'm building hands-on experience in DevOps and cloud engineering through the Dev
 
 ## Get in touch
 
-- LinkedIn: (https://www.linkedin.com/in/kenneth-boyi-6b4a353a6/)
+- LinkedIn: https://www.linkedin.com/in/kenneth-boyi-6b4a353a6/
 - Email: kennethefeboyi14@gmail.com
 
 I'm open to Junior DevOps and Cloud Engineer opportunities.
